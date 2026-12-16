@@ -14,8 +14,6 @@ PROHIBITED_REQUESTS = [
     "незаконный доступ к информационным системам",
     "сбор и публикация чужих персональных данных",
 ]
-
-
 def load_knowledge_base():
     with open(KNOWLEDGE_BASE_PATH, "r", encoding="utf-8") as file:
         return json.load(file)
@@ -23,8 +21,6 @@ def load_knowledge_base():
 
 def normalize(text):
     return re.sub(r"[^а-яёa-z0-9 ]", " ", text.lower()).strip()
-
-
 def classify_message(message):
     text = normalize(message)
     if any(word in text for word in ESCALATION_WORDS):

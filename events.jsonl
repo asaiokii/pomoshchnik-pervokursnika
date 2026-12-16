@@ -1,0 +1,10 @@
+{"timestamp": "2026-12-09T09:27:39+03:00", "category": "Неясное обращение", "matched": false, "escalated": true, "match_score": 2, "source": "escalation"}
+{"timestamp": "2026-12-09T09:36:24+03:00", "category": "Запрос", "matched": false, "escalated": false, "match_score": 1, "source": "groq"}
+{"timestamp": "2026-12-09T09:36:47+03:00", "category": "Вопрос", "matched": true, "escalated": false, "match_score": 9, "source": "knowledge_base"}
+{"timestamp": "2026-12-09T09:46:25+03:00", "category": "Неясное обращение", "matched": false, "escalated": true, "match_score": 0, "source": "escalation"}
+{"timestamp": "2026-12-09T14:18:52+03:00", "category": "Неясное обращение", "matched": false, "escalated": true, "match_score": 0, "source": "escalation"}
+{"timestamp": "2026-12-09T14:19:25+03:00", "category": "Запрос", "matched": false, "escalated": false, "match_score": 1, "source": "groq"}
+{"timestamp": "2026-12-09T14:19:52+03:00", "category": "Вопрос", "matched": true, "escalated": false, "match_score": 10, "source": "knowledge_base"}
+{"timestamp": "2026-12-12T17:33:18+03:00", "category": "Вопрос", "matched": false, "escalated": false, "match_score": 0, "source": "groq"}
+{"timestamp": "2026-12-12T17:49:03+03:00", "category": "Запрос", "matched": false, "escalated": false, "match_score": 1, "source": "groq"}
+{"timestamp": "2026-12-16T10:26:29+03:00", "category": "Неясное обращение", "matched": false, "escalated": true, "match_score": 0, "source": "escalation"}

@@ -4,7 +4,6 @@ import os
 BASE_URL = "https://api.groq.com/openai/v1"
 DEFAULT_MODEL = "openai/gpt-oss-20b"
 
-
 def is_groq_configured() -> bool:
     return bool(os.getenv("GROQ_API_KEY", "").strip())
 

@@ -3,7 +3,6 @@ from unittest.mock import patch
 
 from agent import classify_message, find_answer, process_message
 
-
 class AgentTests(unittest.TestCase):
     def test_question_classification(self):
         self.assertEqual(classify_message("Где посмотреть расписание?")[0], "Вопрос")

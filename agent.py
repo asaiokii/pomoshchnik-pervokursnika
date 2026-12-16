@@ -1,6 +1,5 @@
 import json
 import re
-
 from config import KNOWLEDGE_BASE_PATH
 from groq_client import ask_groq, is_groq_configured
 

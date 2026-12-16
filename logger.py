@@ -3,7 +3,6 @@ from datetime import datetime
 
 from config import EVENT_LOG_PATH, LOG_DIR
 
-
 def log_event(result):
     """Хранит только технические метаданные; текст обращения не записывается."""
     LOG_DIR.mkdir(exist_ok=True)
